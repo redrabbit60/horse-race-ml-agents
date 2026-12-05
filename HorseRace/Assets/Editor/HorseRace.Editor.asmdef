@@ -1,0 +1,14 @@
+{
+    "name": "HorseRace.Editor",
+    "references": [
+        "SetupCheck",
+        "Horse",
+        "Race",
+        "Unity.ML-Agents",
+        "Unity.InferenceEngine"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

@@ -1,0 +1,7 @@
+{
+    "name": "SetupCheck",
+    "references": [
+        "Unity.ML-Agents"
+    ],
+    "autoReferenced": false
+}

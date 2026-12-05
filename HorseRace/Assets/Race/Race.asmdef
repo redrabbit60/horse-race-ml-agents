@@ -1,0 +1,8 @@
+{
+    "name": "Race",
+    "references": [
+        "Horse",
+        "Unity.ML-Agents"
+    ],
+    "autoReferenced": false
+}

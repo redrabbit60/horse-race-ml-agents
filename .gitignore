@@ -1,0 +1,29 @@
+# Folders Unity writes
+HorseRace/Library/
+HorseRace/Temp/
+HorseRace/Logs/
+HorseRace/obj/
+HorseRace/UserSettings/
+HorseRace/.vscode/
+HorseRace/*.csproj
+HorseRace/*.sln
+HorseRace/*.slnx
+HorseRace/Assets/ML-Agents/
+HorseRace/Assets/ML-Agents.meta
+
+# Builds, training results and the Python environment
+Builds/
+results/
+vendor/
+.venv/
+__pycache__/
+
+# The Finder writes this into any folder it opens
+.DS_Store
+
+# Run logs. Only the 40 races behind docs/stage_patterns.md are kept.
+logs/*
+!logs/race/
+logs/race/*
+!logs/race/field10_2400/
+player.log
