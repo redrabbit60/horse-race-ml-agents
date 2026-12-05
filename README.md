@@ -19,10 +19,10 @@ Unity 6 と ML-Agents で、物理演算で動く 4 本脚の馬に走り方を�
 ```mermaid
 flowchart LR
     field["出走表<br/>能力・脚質・調子"] --> runner["レースの駆け引き<br/>ルール"]
+    runner --> record["レースの記録<br/>出来事と位置"]
+    record ---> count["区間ごとの集計"]
     runner -- 出したい速さ --> horse["走り<br/>学習したモデル"]
     horse -- 位置と速さ --> runner
-    runner --> record["レースの記録<br/>出来事と位置"]
-    record --> count["区間ごとの集計"]
 ```
 
 ## 結果
